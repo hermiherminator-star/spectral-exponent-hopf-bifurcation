@@ -1,0 +1,105 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+.env
+.venv
+venv/
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+nul
+
+# PDFs (too large for git, paper compiled from .tex)
+*.pdf
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data caches
+eeg_batch_progress.json
+model_regime_cache.json
+ADVANCED_VALIDATION_RESULTS.json
+EXT_COMPREHENSIVE_RESULTS.json
+
+# Paper source files (submitted separately to journal)
+ABSTRACT_PLAINTEXT.txt
+COVER_LETTER.tex
+PAPER_V2_FINAL.tex
+
+# Submission archive
+PRE_submission.zip
+
+# Legacy files not part of current publication
+ABHANDLUNG*
+DISSERTATION*
+PAPER_CONSOLIDATED*
+PAPER_FINAL_VISION*
+PAPER_Scientific*
+PAPER_V2_CHECK*
+PAPER_V2_FIX*
+50%*
+75%*
+Choas_Reif*
+Submission Ready/
+
+# Legacy figures
+EXP*.png
+EXT*.png
+TEST*.png
+analysis_*.png
+
+# Legacy markdown/text docs
+ADVANCED_SIMULATIONS_REPORT.md
+ADVANCED_VALIDATION_SUMMARY.txt
+DIMENSIONAL_ANALYSIS.md
+EXTENDED_REFERENCES.md
+FINAL_PUBLICATION_PACKAGE_README.md
+FINAL_PUBLICATION_SUMMARY.md
+LITERATURE_COMPARISON.md
+MATHEMATICAL_DERIVATIONS.md
+PACKAGE_VERIFICATION.txt
+PHI_NEGATIVITY_ANALYSIS.md
+ABHANDLUNG_VEROEFFENTLICHUNG_DE.md
+00_START_HERE.md
+
+# Legacy/intermediate Python scripts
+advanced_analysis.py
+advanced_simulations_validation.py
+advanced_validation_suite.py
+extended_analysis_final.py
+extended_experiments_comprehensive.py
+experiments_for_publication.py
+quick_advanced_tests.py
+scaling_experiments.py
+test_analysis.py
+test_final_report.py
+test_quick.py
+test_simple.py
+test_visualization.py
+
+# OS
+Thumbs.db
+.DS_Store
